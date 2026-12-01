@@ -20,6 +20,10 @@ Entries are written for users to scan: one sentence each, saying where something
 
 - **Updates**: Serve macOS incremental updates from GitHub Releases and keep a Cloudflare backup (#911). / **更新**：macOS 增量包从 GitHub Release 下载，Cloudflare 保留备份（#911）。
 
+### Fixed / 修复
+
+- **Interface**: English text now uses one name each for Wanted, the guided tour, and Maintenance, and several mistranslated labels are corrected. / **界面**：英文界面里「想要」「新手教程」「应用与维护」各统一成一种叫法，并修正几处错译。
+
 ## [0.64.0] - 2026-11-30
 
 ### Added / 新增
