@@ -664,7 +664,7 @@ Windows 上 TLS 私钥禁用了权限继承，只允许实际运行服务的账�
 - 这只适合临时预览，不是稳定域名，也没有团队账号或 Cloudflare Access 这一层。
 - 随机地址只保存在数据目录的状态文件里。不要把它存进书签、文档或公开配置。
 - cloudflared 需要能出站访问 TCP/UDP `7844` 端口。被防火墙或代理挡住时页面会显示失败；已经显示了随机地址，不代表连接已经成功。
-- Windows 测试包自带经过 SHA-256 校验的 `cloudflared.exe`。源码运行需要自己安装官方 cloudflared，Peach 按设置文件的 `tunnel.binary`、环境变量 `PEACH_CLOUDFLARED`、PATH 的顺序查找。
+- Windows 测试包自带经过 SHA-256 校验的 `cloudflared.exe`。源码运行需要自己安装官方 cloudflared，Peach 按环境变量 `PEACH_CLOUDFLARED`、设置文件的 `tunnel.binary`、PATH 的顺序查找；设了环境变量时不读 `tunnel.binary`。
 - 源码部署时，Cloudflare 连的是本机实际的 HTTPS 服务，并带上项目 CA 和 mDNS 名字做校验；测试包连的是本机回环的 HTTP 端口。
 
 ### 命名隧道（仅源码部署）
