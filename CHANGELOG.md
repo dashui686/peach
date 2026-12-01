@@ -20,6 +20,10 @@ Entries are written for users to scan: one sentence each, saying where something
 
 - **Updates**: Serve macOS incremental updates from GitHub Releases and keep a Cloudflare backup (#911). / **更新**：macOS 增量包从 GitHub Release 下载，Cloudflare 保留备份（#911）。
 
+### Fixed / 修复
+
+- **Interface**: English help answers from the AI assistant now use the same page and button names as the interface. / **界面**：AI 助手的英文使用说明改用与界面一致的页面和按钮名。
+
 ## [0.64.0] - 2026-11-30
 
 ### Added / 新增
