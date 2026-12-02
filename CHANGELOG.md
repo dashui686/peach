@@ -16,6 +16,10 @@ Entries are written for users to scan: one sentence each, saying where something
 
 ## [Unreleased]
 
+### Added / 新增
+
+- **Settings**: Connect a NAS to ChatGPT from desktop Peach and manage subscription sharing in a paired browser (#973). / **配置**：可以在桌面 Peach 为 NAS 连接 ChatGPT，并在配对浏览器中管理订阅共享（#973）。
+
 ### Changed / 变更
 
 - **Interface**: Select another poster while wall details are open, with an enlarged cover and a disc that fits its dimensions (#967). / **界面**：海报墙展开详情时可点选另一张海报，放大封面随之切换，光盘直径随封面宽高调整（#967）。
@@ -49,6 +53,8 @@ Entries are written for users to scan: one sentence each, saying where something
 - **Interface**: English text now follows the glossary, with one name each for Wanted, the guided tour, Maintenance, videos, the collection, and directories. / **界面**：英文界面按术语表统一叫法（想要、新手教程、应用与维护、作品、馆藏、目录等），并修正几处错译。
 - **Interface**: English help answers from the AI assistant now use the same page and button names as the interface. / **界面**：AI 助手的英文使用说明改用与界面一致的页面和按钮名。
 - **Settings**: The page contents menu stays clear of the sticky settings navigation on narrow screens (#958). / **配置**：修复窄屏设置目录与吸顶导航重叠（#958）。
+- **Playback**: Open NAS media with a player on the viewing device or copy its network playback address (#973). / **播放**：可在访问设备上用外部播放器打开 NAS 媒体，或复制网络播放地址（#973）。
+- **Settings**: Show supported settings and guide steps for each host and browser, with separate copyable blocks for host commands (#973). / **配置**：设置和教程按主机与浏览器能力显示，需在宿主机执行的命令可单独复制（#973）。
 
 ## [0.64.0] - 2026-11-30
 
